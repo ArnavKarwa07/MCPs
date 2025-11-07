@@ -1,0 +1,24 @@
+// Scenario 1
+{
+	"servers": {
+		"fastmcp-calculator": {
+			"command": "python",
+			"args": [
+				"FastMCP-STDIO/fastmcp-calculator.py"
+			]
+		},
+        "fastapi-mcp-calculator": {
+            "command": "npx",
+            "args": [
+                "mcp-remote",
+                "http://localhost:8002/mcp"
+            ]
+        },
+        "feed-mcp": {
+            "command": "python",
+            "args": [
+                "FastMCP-HTTP/feed_mcp.py",
+            ]
+        }
+	},
+}

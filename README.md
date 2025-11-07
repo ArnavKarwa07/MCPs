@@ -27,3 +27,5 @@ HTTP/SSE Transport:
 - MCP inspector: `npx @modelcontextprotocol/inspector <command>`
 - command - is any python command - generally "python file.py"
 - Example: `npx @modelcontextprotocol/inspector python fastmcp-calculator.py`
+- Example: `npx @modelcontextprotocol/inspector http://127.0.0.1:8000/mcp`
+- Example: `npx @modelcontextprotocol/inspector python feed_mcp.py`
